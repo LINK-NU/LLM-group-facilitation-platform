@@ -4,7 +4,7 @@ appnope==0.1.4
 asgiref==3.8.1
 asttokens==3.0.0
 attrs==25.1.0
-autobahn==24.4.2
+autobahn==26.10.1
 Automat==24.8.1
 awsebcli==3.24.1
 backcall==0.2.0
